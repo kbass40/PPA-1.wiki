@@ -11,7 +11,7 @@
 ### By: Kyle Bassignani and Daniel Tymecki
 
 ### Due: Tuesday, September 11th
-## Project Layout and Organization Conventions
+# Project Layout and Organization Conventions
 This project was built using Python 3.7.1. Our unit testing framework leveraged pytest version 4.0.2, the current industry standard for Python testing. 
 
 In terms of organization, our functionality and our tests are divided into separate modules. The functionality module is named according to the function it defines (e.g. BMI.py). The testing module is defined using the name of the functionally it tests, with an additional “_test” suffix (e.g. BMI_test.py). Within these testing modules, each unit test is named descriptively by exactly what it tests with a distinctive “test_” prefix. For example, BMI_test.py has a unit test that checks the function returns a str variable. The naming convention is as follows test_BMI_returns_string_argument(). The name of the function clearly defines what the test check for. 

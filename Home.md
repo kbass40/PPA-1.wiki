@@ -13,7 +13,7 @@ Setup and Execution Instructions
 See the README on the GitHub Repo for instructions.
 Testing Evidence
 
-![Image 1](https://drive.google.com/file/d/1jyPva-Asr1r30Ou2wJQVseIBY9BNPtiY/view?usp=sharing)  
+![Image 1](https://github.com/kbass40/PPA-1/blob/master/tests.JPG)  
 Image 1: Depicts all tests passing via our unit testing framework - pytest 4.0.2
 Testing Coverage
 To test our coverage, we utilized the coverage.py package add on to analyze our code and summarize the testability of our application. One caveat to this was that in order to count as covered code, the test needed to be run during the execution of the program.This meant that we purposely had to fail every failsafe for it to appear tested on our report. This explains why this coverage report is slightly inaccurate, as our tests covered all facets of our function, but we could not fail every condition during the execution. We left some type checking in our program, so that the code would be safe for different uses, but in the case of this program there was input checking on the front end to ensure the user enters correct values.

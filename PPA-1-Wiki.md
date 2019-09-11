@@ -8,9 +8,9 @@
 # Professional Practice Assignment 1 --- Intro to Unit Testing & T/BDD 
 
 
-## By: Kyle Bassignani and Daniel Tymecki
+### ## By: Kyle Bassignani and Daniel Tymecki
 
-Due: Tuesday, September 11th
+### Due: Tuesday, September 11th
 ## Project Layout and Organization Conventions
 This project was built using Python 3.7.1. Our unit testing framework leveraged pytest version 4.0.2, the current industry standard for Python testing. 
 

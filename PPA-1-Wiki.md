@@ -8,7 +8,7 @@
 # Professional Practice Assignment 1 --- Intro to Unit Testing & T/BDD 
 
 
-### ## By: Kyle Bassignani and Daniel Tymecki
+### By: Kyle Bassignani and Daniel Tymecki
 
 ### Due: Tuesday, September 11th
 ## Project Layout and Organization Conventions
